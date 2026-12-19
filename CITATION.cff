@@ -3,12 +3,15 @@ message: "If you use this code, please cite it as below."
 title: "Space-glide quantum walk: code for 'Möbius twists in discrete-time quantum walks'"
 type: software
 version: 1.1.0
-date-released: "2026-12-18"
+date-released: "2026-12-19"
 doi: 10.5281/zenodo.24336240
 identifiers:
   - type: doi
     value: 10.5281/zenodo.24336240
     description: "All versions (resolves to the latest)"
+  - type: doi
+    value: 10.5281/zenodo.25416731
+    description: "Version 1.1.0"
   - type: doi
     value: 10.5281/zenodo.24336241
     description: "Version 1.0.0"
